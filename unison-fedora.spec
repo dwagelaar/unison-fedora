@@ -1,7 +1,7 @@
 # These is the exact upstream version we are packaging
 %global ver_maj 2
 %global ver_min 53
-%global ver_patch 7
+%global ver_patch 8
 
 # All Unison versions sharing ver_compat are compatible
 # Examples are 2.13.15 and 2.13.16 -> ver_compat == 2.13
@@ -255,6 +255,9 @@ fi
 %{_bindir}/unison-fsmonitor-%{ver_compat}
 
 %changelog
+* Sat Apr 4 2026 Dennis Wagelaar <dwagelaar@gmail.com> - 2.53.8-1
+- Updated to Version 2.53.8
+
 * Thu May 8 2025 Dennis Wagelaar <dwagelaar@gmail.com> - 2.53.7-1
 - Updated to Version 2.53.7
 
