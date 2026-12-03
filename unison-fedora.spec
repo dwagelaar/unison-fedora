@@ -37,7 +37,7 @@ Source0:   https://github.com/bcpierce00/unison/archive/refs/tags/v%{ver_maj}.%{
 # BuildArch:     noarch
 ExcludeArch:   sparc64 s390 s390x
 
-BuildRequires: ocaml texlive-latex-bin-bin
+BuildRequires: ocaml texlive-latex-bin-bin texlive-metafont texlive-ec
 
 Requires:   %{name}-ui = %{version}-%{release}
 
@@ -72,7 +72,7 @@ Requires: %name = %{version}-%{release}
 Provides:   %{name}-ui = %{version}-%{release}
 
 # Enforce the switch from unison to unisonN.NN
-Obsoletes: unison < 2.52.0-1
+Obsoletes: unison < 2.53.8-2
 # Let users just install "unison" if they want
 %if 0%{?provide_unison}
 Provides: unison = %{version}-%{release}
@@ -255,8 +255,17 @@ fi
 %{_bindir}/unison-fsmonitor-%{ver_compat}
 
 %changelog
-* Sat Apr 4 2026 Dennis Wagelaar <dwagelaar@gmail.com> - 2.53.8-1
+* Thu Dec 3 2026 Dennis Wagelaar <dwagelaar@gmail.com> - 2.54.0-2
+- Fix build for Fedora 45 and Rawhide
+
+* Wed Dec 2 2026 Dennis Wagelaar <dwagelaar@gmail.com> - 2.54.0-1
+- Updated to version 2.54.0
+
+* Sat Apr 4 2026 Dennis Wagelaar <dwagelaar@gmail.com> - 2.53.8-2
 - Updated to Version 2.53.8
+
+* Thu May 8 2025 Dennis Wagelaar <dwagelaar@gmail.com> - 2.53.7-2
+- Build unison-manual.html from source
 
 * Thu May 8 2025 Dennis Wagelaar <dwagelaar@gmail.com> - 2.53.7-1
 - Updated to Version 2.53.7
